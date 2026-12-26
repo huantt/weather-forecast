@@ -3,9 +3,9 @@
 
 `Hanoi, Vietnam - 26/12/2026`
 
-<img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/>
+<img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/>
 
-Partly Cloudy
+Sunny
 
 </div>
 
@@ -17,19 +17,19 @@ Partly Cloudy
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td>
+        <td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>14.3 °C</td><td>13.9 °C</td><td>13.6 °C</td><td>13.3 °C</td><td>13.4 °C</td><td>13.2 °C</td><td>12.9 °C</td><td>12.7 °C</td><td>13.1 °C</td><td>13.6 °C</td><td>14.3 °C</td><td>15.4 °C</td><td>16.5 °C</td><td>17.4 °C</td><td>17.7 °C</td><td>17.8 °C</td><td>17.7 °C</td><td>16.4 °C</td><td>15 °C</td><td>13.9 °C</td><td>13.2 °C</td><td>12.5 °C</td><td>11.9 °C</td><td>11.5 °C</td>
+        <td>14.3 °C</td><td>13.9 °C</td><td>13.6 °C</td><td>13.3 °C</td><td>13.4 °C</td><td>13.2 °C</td><td>12.9 °C</td><td>12.7 °C</td><td>13.1 °C</td><td>13.6 °C</td><td>14.4 °C</td><td>15.3 °C</td><td>16.6 °C</td><td>17.5 °C</td><td>17.8 °C</td><td>17.9 °C</td><td>17.8 °C</td><td>16.6 °C</td><td>15.1 °C</td><td>14 °C</td><td>13.4 °C</td><td>12.7 °C</td><td>12 °C</td><td>11.6 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>14 kph</td><td>14.4 kph</td><td>15.1 kph</td><td>16.2 kph</td><td>18.7 kph</td><td>18.7 kph</td><td>18.7 kph</td><td>18.4 kph</td><td>18.7 kph</td><td>19.4 kph</td><td>20.5 kph</td><td>20.2 kph</td><td>19.8 kph</td><td>18.4 kph</td><td>16.9 kph</td><td>16.2 kph</td><td>15.8 kph</td><td>14.4 kph</td><td>13 kph</td><td>11.9 kph</td><td>10.8 kph</td><td>10.1 kph</td><td>9.4 kph</td><td>9.4 kph</td>
+        <td>14 kph</td><td>14.4 kph</td><td>15.1 kph</td><td>16.2 kph</td><td>18.7 kph</td><td>18.7 kph</td><td>18.7 kph</td><td>18.4 kph</td><td>18.7 kph</td><td>19.4 kph</td><td>19.4 kph</td><td>19.8 kph</td><td>19.8 kph</td><td>18.7 kph</td><td>17.3 kph</td><td>16.2 kph</td><td>15.5 kph</td><td>14 kph</td><td>13 kph</td><td>11.5 kph</td><td>11.2 kph</td><td>10.4 kph</td><td>9.7 kph</td><td>9.4 kph</td>
     </tr>
 </table>
 
@@ -44,24 +44,24 @@ Partly Cloudy
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/149.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/149.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Partly Cloudy</td><td width="200px">Smoky haze</td><td width="200px">Sunny</td>
+        <td width="200px">Sunny</td><td width="200px">Smoky haze</td><td width="200px">Sunny</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>11.5 -  17.8 °C</td><td>9.2 -  17.1 °C</td><td>9.6 -  19.9 °C</td>
+        <td>11.6 -  17.9 °C</td><td>9.4 -  17.2 °C</td><td>9.6 -  19.8 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>20.5 kph</td><td>14.4 kph</td><td>11.9 kph</td>
+        <td>19.8 kph</td><td>14.8 kph</td><td>11.9 kph</td>
     </tr>
 </table>
 
 
-*Updated at: 2026-12-26T05:44:44Z*
+*Updated at: 2026-12-26T12:53:37Z*
 
 ## GitHub Actions: Embed up-to-date Weather in your README
 <details>
