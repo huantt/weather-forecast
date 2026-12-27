@@ -61,7 +61,7 @@ Smoky haze
 </table>
 
 
-*Updated at: 2026-12-26T21:43:35Z*
+*Updated at: 2026-12-27T01:27:38Z*
 
 ## GitHub Actions: Embed up-to-date Weather in your README
 <details>
